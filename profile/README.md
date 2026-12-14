@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/duh-vcs/duh/main/studio/assets/duh-studio.svg" width="96" alt="DUH">
+  <img src="https://raw.githubusercontent.com/duh-vcs/duh/main/studio/assets/duh-studio.svg" width="160" alt="DUH's logo: a star system in a glass globe, ringed by a D">
 </p>
 
 <h1 align="center">DUH</h1>
@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://github.com/duh-vcs/duh/releases/latest"><b>Download</b></a> ·
   <a href="https://github.com/duh-vcs/duh#install">Install</a> ·
-  <a href="https://github.com/duh-vcs/duh/tree/main/docs">Docs</a> ·
+  <a href="https://duh-vcs.github.io/">Docs</a> ·
   <a href="https://github.com/duh-vcs/duh/issues">Report something</a>
 </p>
 
@@ -50,6 +50,7 @@ nix run github:duh-vcs/duh#duh      # the command line
 | | |
 |---|---|
 | **[duh](https://github.com/duh-vcs/duh)** | DUH itself: the engine, the command line and DUH Studio |
+| **[duh-vcs.github.io](https://github.com/duh-vcs/duh-vcs.github.io)** | The website, [duh-vcs.github.io](https://duh-vcs.github.io/): the docs from duh, as one searchable site |
 | **[plainwire](https://github.com/duh-vcs/plainwire)** | Storage connections (HTTP, FTP, SFTP) that need no async runtime, so DUH's command line starts none |
 | **[opendal](https://github.com/duh-vcs/opendal)** | A small patch on Apache OpenDAL, so its storage services work without one too |
 | **[reqsign](https://github.com/duh-vcs/reqsign)** | The same, for Apache Reqsign's Google Cloud signing |
